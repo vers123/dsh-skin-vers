@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#040816"/>
+      <stop offset="0.55" stop-color="#0b1b33"/>
+      <stop offset="1" stop-color="#062b32"/>
+    </linearGradient>
+    <radialGradient id="glow-teal" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-blue" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#2dd4bf" stop-opacity="0.48"/>
+      <stop offset="0.68" stop-color="#818cf8" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="38"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <ellipse cx="1160" cy="240" rx="520" ry="290" fill="url(#glow-teal)" filter="url(#blur)"/>
+  <ellipse cx="280" cy="690" rx="540" ry="300" fill="url(#glow-blue)" filter="url(#blur)"/>
+  <path d="M-120 548C180 330 420 592 760 390C1020 236 1230 402 1720 170V312C1280 540 1010 386 770 504C430 676 210 392-120 654Z" fill="url(#aurora)" filter="url(#blur)"/>
+  <g stroke="#c7fff5" stroke-width="1.5" opacity="0.1">
+    <path d="M160 0V900M360 0V900M560 0V900M760 0V900M960 0V900M1160 0V900M1360 0V900M1560 0V900"/>
+  </g>
+  <g fill="#d8fbff">
+    <circle cx="140" cy="120" r="1.6" opacity="0.7"/>
+    <circle cx="310" cy="70" r="1.2" opacity="0.55"/>
+    <circle cx="470" cy="160" r="1.8" opacity="0.65"/>
+    <circle cx="610" cy="82" r="1.4" opacity="0.6"/>
+    <circle cx="760" cy="200" r="1.2" opacity="0.5"/>
+    <circle cx="900" cy="90" r="1.8" opacity="0.7"/>
+    <circle cx="1050" cy="150" r="1.3" opacity="0.55"/>
+    <circle cx="1210" cy="60" r="1.6" opacity="0.7"/>
+    <circle cx="1370" cy="140" r="1.2" opacity="0.5"/>
+    <circle cx="1490" cy="70" r="1.7" opacity="0.65"/>
+    <circle cx="220" cy="300" r="1.2" opacity="0.45"/>
+    <circle cx="420" cy="360" r="1.5" opacity="0.5"/>
+    <circle cx="650" cy="470" r="1.1" opacity="0.4"/>
+    <circle cx="860" cy="310" r="1.4" opacity="0.55"/>
+    <circle cx="1080" cy="390" r="1.2" opacity="0.45"/>
+    <circle cx="1280" cy="480" r="1.6" opacity="0.55"/>
+    <circle cx="1470" cy="340" r="1.2" opacity="0.5"/>
+    <circle cx="530" cy="620" r="1.3" opacity="0.4"/>
+    <circle cx="980" cy="650" r="1.1" opacity="0.35"/>
+    <circle cx="1390" cy="700" r="1.4" opacity="0.4"/>
+  </g>
+  <g fill="none" stroke="#a5f3fc" opacity="0.18">
+    <circle cx="1230" cy="190" r="96"/>
+    <circle cx="1230" cy="190" r="132"/>
+  </g>
+</svg>

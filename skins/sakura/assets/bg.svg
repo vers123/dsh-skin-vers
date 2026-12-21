@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7ed"/>
+      <stop offset="0.52" stop-color="#feeae9"/>
+      <stop offset="1" stop-color="#fde2e4"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fff1f2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rose" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f9a8d4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#f9a8d4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+    <path id="petal" d="M0 0C6-12 20-16 26-5C22 8 8 12 0 0Z"/>
+  </defs>
+  <rect width="1600" height="900" fill="url(#paper)"/>
+  <circle cx="1230" cy="190" r="390" fill="url(#sun)"/>
+  <ellipse cx="270" cy="740" rx="430" ry="280" fill="url(#rose)" filter="url(#soft)"/>
+  <g fill="#e8a0b4" opacity="0.24">
+    <use href="#petal" transform="translate(160 160) rotate(24) scale(1.6)"/>
+    <use href="#petal" transform="translate(430 120) rotate(-32) scale(1.1)"/>
+    <use href="#petal" transform="translate(690 230) rotate(48) scale(1.4)"/>
+    <use href="#petal" transform="translate(960 120) rotate(-14) scale(1.2)"/>
+    <use href="#petal" transform="translate(1210 330) rotate(62) scale(1.7)"/>
+    <use href="#petal" transform="translate(1440 160) rotate(-46) scale(1.2)"/>
+    <use href="#petal" transform="translate(260 450) rotate(-68) scale(1.3)"/>
+    <use href="#petal" transform="translate(590 540) rotate(18) scale(1.5)"/>
+    <use href="#petal" transform="translate(860 460) rotate(-52) scale(1.0)"/>
+    <use href="#petal" transform="translate(1120 620) rotate(32) scale(1.3)"/>
+    <use href="#petal" transform="translate(1420 520) rotate(-28) scale(1.6)"/>
+    <use href="#petal" transform="translate(150 760) rotate(54) scale(1.4)"/>
+    <use href="#petal" transform="translate(500 780) rotate(-22) scale(1.2)"/>
+    <use href="#petal" transform="translate(810 750) rotate(44) scale(1.1)"/>
+    <use href="#petal" transform="translate(1210 800) rotate(-58) scale(1.5)"/>
+    <use href="#petal" transform="translate(1480 770) rotate(16) scale(1.2)"/>
+  </g>
+  <g fill="#f4c2cc" opacity="0.18">
+    <use href="#petal" transform="translate(60 310) rotate(38) scale(2.0)"/>
+    <use href="#petal" transform="translate(760 60) rotate(-40) scale(1.8)"/>
+    <use href="#petal" transform="translate(1360 300) rotate(18) scale(1.9)"/>
+    <use href="#petal" transform="translate(1020 820) rotate(50) scale(2.1)"/>
+    <use href="#petal" transform="translate(360 840) rotate(-16) scale(1.8)"/>
+  </g>
+  <g fill="none" stroke="#e8a0b4" stroke-width="1" opacity="0.14">
+    <path d="M0 650C260 540 430 620 650 520C850 430 1040 470 1260 360C1410 285 1510 300 1600 250"/>
+    <path d="M0 690C260 580 450 660 670 555C880 455 1050 510 1280 395C1430 320 1530 330 1600 290"/>
+  </g>
+</svg>

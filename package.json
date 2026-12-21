@@ -1,0 +1,57 @@
+{
+  "name": "@vers123/dsh-skin-vers",
+  "version": "0.1.4",
+  "private": true,
+  "description": "Skin studio for DeepSeek Harness Web: built-in and user skins, original gradient backgrounds, character overlays, and import/export.",
+  "author": "vers123",
+  "type": "module",
+  "icon": "./icon.png",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "skins",
+    "locale",
+    "icon.png",
+    "README.md",
+    "README.en.md",
+    "UPGRADING.md",
+    "CHANGELOG.md",
+    "ASSETS.md",
+    "PLAN.md",
+    "LICENSE",
+    "cordis.patch.yml"
+  ],
+  "engines": {
+    "dsh": ">=0.2.3-0 <0.4.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vers123/dsh-skin-vers.git"
+  },
+  "homepage": "https://github.com/vers123/dsh-skin-vers#readme",
+  "bugs": {
+    "url": "https://github.com/vers123/dsh-skin-vers/issues"
+  }
+}

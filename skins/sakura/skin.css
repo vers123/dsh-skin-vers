@@ -1,0 +1,20 @@
+/* dsh-skin-vers: sakura
+   Only token-aware, non-structural adjustments. The plugin sets
+   body[data-skin-vers="sakura"] while this skin is active. */
+
+body[data-skin-vers="sakura"] ::selection {
+  background: color-mix(in srgb, var(--dsw-alias-brand-primary) 28%, transparent);
+}
+
+body[data-skin-vers="sakura"] * {
+  scrollbar-color: color-mix(in srgb, var(--dsw-alias-brand-primary) 40%, transparent) transparent;
+}
+
+body[data-skin-vers="sakura"] pre,
+body[data-skin-vers="sakura"] code {
+  border-radius: 12px;
+}
+
+body[data-skin-vers="sakura"] hr {
+  border-color: var(--dsw-alias-border-l1);
+}
