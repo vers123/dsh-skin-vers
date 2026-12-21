@@ -4,7 +4,7 @@
 
 给 DeepSeek Harness（DSH）Web 界面用的**皮肤工作室**：内置两套带原创渐变背景的皮肤，也支持把自定义皮肤放进 `$DSH_HOME/skin-vers/skins`；在设置里切换皮肤、调整背景图片/视频、角色浮层、透明度与强调色，并导入/导出 `.dshskin.json`。
 
-> **项目状态** 本项目已在 [GitHub](https://github.com/vers123/dsh-skin-vers) 公开，暂未发布 npm，不保证桌面端适配。内置皮肤使用项目原创的 SVG 渐变背景和插件图标；原受限美术素材已移除。安装前请阅读 [ASSETS.md](ASSETS.md)。
+> **项目状态** 本项目已在 [GitHub](https://github.com/vers123/dsh-skin-vers) 公开，暂未发布 npm，不保证桌面端适配。内置皮肤使用项目原创的 SVG 渐变背景；插件图标使用项目所有者提供的角色头像（不纳入 MIT）；除该图标外，原受限插画、角色与视频素材未包含在仓库中。安装前请阅读 [ASSETS.md](ASSETS.md)。
 
 ## 特性
 
@@ -210,9 +210,9 @@ npm pack --dry-run
 ## 致谢
 
 - [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 与 [Cordis](https://github.com/cordiverse/cordis)
-- 内置背景与图标为项目原创素材，来源说明见 [ASSETS.md](ASSETS.md)
+- 内置背景为本项目原创素材；插件图标为项目所有者提供的角色头像，详见 [ASSETS.md](ASSETS.md)
 - 内置皮肤的 token 设计参考了 DSH `ui-theme` 的语义 token 与现有社区主题
 
 ## 许可证
 
-代码、内置背景、插件图标与文档均以 [MIT](LICENSE) 许可发布；素材说明见 [ASSETS.md](ASSETS.md)。
+代码、内置 SVG 背景与文档均以 [MIT](LICENSE) 许可发布；插件图标 `icon.png` 不在 MIT 范围内，详见 [LICENSE](LICENSE) 与 [ASSETS.md](ASSETS.md)。

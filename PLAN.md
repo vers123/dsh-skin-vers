@@ -1,6 +1,6 @@
 # dsh-skin-vers 设计与实施计划
 
-> **状态** 当前版本 **v0.1.4**：已公开到 GitHub；适配 DSH `0.3.0-rc.4`；原受限美术素材已从仓库及 Git 历史中移除，内置皮肤改用原创 SVG 背景与原创图标。
+> **状态** 当前版本 **v0.1.5**：已公开到 GitHub；适配 DSH `0.3.0-rc.4`；内置皮肤使用原创 SVG 背景，插件图标使用项目所有者提供的角色头像（不在 MIT 范围）。
 
 ## 1. 目标与成功标准
 
@@ -68,7 +68,7 @@ dsh-skin-vers/
 │  ├─ nightfall/            # 夜岚
 │  └─ sakura/               # 纸樱
 ├─ locale/{en,zh}.json      # 插件显示元数据
-├─ icon.png                 # 原创插件图标（256×256）
+├─ icon.png                 # 插件图标（项目所有者提供的角色头像，640×640）
 ├─ tests/                   # node --test
 ├─ README.md / README.en.md
 ├─ PLAN.md / ASSETS.md / LICENSE
@@ -149,7 +149,7 @@ dsh-skin-vers/
 - 单文件 `client.js`：`window.__ModuleLoader__.load({ id, factory(require) { … } })`，React 来自 `require('react')`。
 - `inject: ['theme', 'slots', 'locale']`。
 - `load()` 拉取 catalog/settings；`applyAll()` 合并 token，调用 `ctx.theme.overrideTokens(SOURCE, tokens)`，注入皮肤 CSS，创建固定背景层与角色，设置 `body[data-skin-vers]`。
-- `settings.section` 注册「dsh-skin-vers」页；`settings.section.icon` 使用原创 `icon.png` 插件图标；`shell.overlay` 注册角色，锚定聊天区左下（无聊天容器时回落右下）。
+- `settings.section` 注册「dsh-skin-vers」页；`settings.section.icon` 使用项目所有者提供的角色头像 `icon.png`；`shell.overlay` 注册角色，锚定聊天区左下（无聊天容器时回落右下）。
 - 修改后 250 ms 防抖 PUT；失败回滚并显示原因。
 - 所有 DOM/样式/监听在 `ctx.effect` 中清理；停用后恢复官方背景与主题。
 
@@ -160,8 +160,8 @@ dsh-skin-vers/
 | `nightfall` 夜岚 | `assets/bg.svg`（原创夜极光渐变） | 无 | 深底、半透明层、teal `#5eead4` |
 | `sakura` 纸樱 | `assets/bg.svg`（原创花瓣渐变） | 无 | 米白、暖棕、玫瑰 `#c2627a` |
 
-- 公开版本移除了原插画、视频与 `_library/`；内置皮肤改用项目原创 SVG 渐变背景与新图标，角色浮层仍由用户皮肤自定义。
-- 当前仓库中的素材均按 MIT 发布，说明见 [ASSETS.md](ASSETS.md)。
+- 公开版本移除了原内置插画、视频与 `_library/`；内置皮肤改用项目原创 SVG 渐变背景，插件图标使用项目所有者提供的角色头像，角色浮层仍由用户皮肤自定义。
+- 代码与原创 SVG 背景按 MIT 发布；`icon.png` 为项目所有者提供的角色素材，不在 MIT 许可范围；说明见 [ASSETS.md](ASSETS.md)。
 
 ## 9. 兼容性与升级
 
@@ -195,7 +195,7 @@ dsh-skin-vers/
 
 按 [README.md](README.md#安装) 安装后检查：
 
-1. Plugins 页出现 `dsh-skin-vers`，头像为原创插件图标，名称为 `dsh-skin-vers`；
+1. Plugins 页出现 `dsh-skin-vers`，头像为项目所有者提供的角色头像，名称为 `dsh-skin-vers`；
 2. Settings 出现「dsh-skin-vers」，两套皮肤可切换；
 3. 亮/暗、背景图、视频、角色、透明度、强调色、CSS 开关均生效；
 4. 用户目录放一套皮肤后可见；同名覆盖内置；
@@ -212,7 +212,7 @@ dsh-skin-vers/
 | 视频性能/格式 | H.264 yuv420p + faststart、静音、默认关闭、减少动态时暂停 |
 | 导入包过大 | 48 MiB/16 MiB 上限，超限提示手动复制 |
 | 写接口安全 | 回环 Host + 同源 + body 上限 + 路径校验 |
-| 素材版权 | 公开仓库只含原创 MIT 素材；历史中的私有素材已清除；不发布 npm |
+| 素材版权 | 代码与原创 SVG 背景按 MIT 发布；`icon.png` 为所有者提供的角色素材，不在 MIT 范围；其余私有素材不在公开仓库 |
 | 设置写并发 | 串行队列 + 临时文件 rename；失败回滚 |
 | 首屏闪烁 | 客户端注入晚于首屏，v1 接受；后续可加 host `index-inject` |
 

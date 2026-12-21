@@ -1,6 +1,6 @@
 {
   "name": "@vers123/dsh-skin-vers",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "private": true,
   "description": "Skin studio for DeepSeek Harness Web: built-in and user skins, original gradient backgrounds, character overlays, and import/export.",
   "author": "vers123",

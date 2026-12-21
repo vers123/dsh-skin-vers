@@ -8,6 +8,13 @@
 
 - 升级 DSH 后按 [UPGRADING.md](UPGRADING.md) 验收；通过后再放宽 `engines.dsh`。
 
+## [0.1.5] - 2026-12-21
+
+### Changed
+
+- 插件图标换回项目所有者提供的原始角色头像：将 `pack.png`（640×640 PNG）直接作为 `icon.png`，未经缩放或修改。
+- 插件图标不纳入 MIT 范围；已在 [LICENSE](LICENSE)、[ASSETS.md](ASSETS.md)、README 与升级说明中标注。公开版内置皮肤的背景仍为项目原创 SVG，原内置角色/视频素材仍不包含在仓库中。
+
 ## [0.1.4] - 2026-12-21
 
 ### Changed

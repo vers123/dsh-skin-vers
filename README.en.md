@@ -4,7 +4,7 @@ English | [中文](README.md)
 
 A **skin studio** for the DeepSeek Harness (DSH) Web UI. It ships two skins with original gradient backdrops and loads user skins from `$DSH_HOME/skin-vers/skins`; switch skins in Settings, tune background image/video, character overlay, opacity and accent color, and import/export a `.dshskin.json` bundle.
 
-> **Project status** This project is public on [GitHub](https://github.com/vers123/dsh-skin-vers), is not published to npm yet, and desktop support is unverified. Built-in skins use original SVG gradient backdrops and an original plugin icon; the previously restricted artwork has been removed. See [ASSETS.md](ASSETS.md).
+> **Project status** This project is public on [GitHub](https://github.com/vers123/dsh-skin-vers), is not published to npm yet, and desktop support is unverified. Built-in skins use original SVG gradient backdrops. The plugin icon uses the original character artwork provided by the project owner and is not covered by MIT; apart from that icon, the previously restricted illustrations, characters and videos are not included in this repository. See [ASSETS.md](ASSETS.md).
 
 ## Features
 
@@ -210,9 +210,9 @@ Design, phases and acceptance criteria: [PLAN.md](PLAN.md). References:
 ## Credits
 
 - [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) and [Cordis](https://github.com/cordiverse/cordis)
-- Built-in backdrops and icon are original project assets; see [ASSETS.md](ASSETS.md)
+- Built-in backdrops are original project assets; the plugin icon is character artwork provided by the project owner; see [ASSETS.md](ASSETS.md)
 - Token design follows DSH `ui-theme` and existing community themes
 
 ## License
 
-Code, built-in backdrops, the plugin icon and documentation are released under [MIT](LICENSE); see [ASSETS.md](ASSETS.md) for asset details.
+Code, built-in SVG backdrops and documentation are released under [MIT](LICENSE). The plugin icon `icon.png` is not covered by MIT; see [LICENSE](LICENSE) and [ASSETS.md](ASSETS.md).
